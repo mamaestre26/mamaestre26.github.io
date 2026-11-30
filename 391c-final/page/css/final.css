@@ -141,14 +141,13 @@
     }
 
     #home_page_body, #about_me_body{
-        background-image: url(../assets/logo.svg);
-        background-repeat: repeat;
+        background-color: #C44536;
         background-size: 25%;
     }
     
 
     #bio{
-        background-color: #C44536;
+        background-color: #772E25;
         grid-row:1/2;
         grid-column: 1/2;
         display: flex;
@@ -1065,7 +1064,7 @@
         grid-template-columns:  1fr 1fr 1fr;
         width: 100%;
         grid-template-rows: auto auto;
-        background-color: #C44536;
+        background-color: #197278;
     }
 
     #footer_left{
