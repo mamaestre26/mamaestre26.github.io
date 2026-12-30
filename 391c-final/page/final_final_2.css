@@ -1,0 +1,1604 @@
+    header{ 
+        background-image: none;
+        background-size:cover ;
+        font-family: 'gravitas one';
+        text-align: center;
+        padding: 2rem;
+        padding-top: 10px;   
+        padding-bottom: 0;
+    }
+
+    header h1{
+        color: #772E25;
+    }
+
+    #name_logo{
+        width: 300px;
+        height: auto;
+        padding: 2rem 3rem;
+    }
+
+    #name_logo:hover{
+        filter: drop-shadow(8px 8px 10px black);
+        transition: 2s ease;
+    }
+
+    h1{
+        font-size: 3rem;
+        margin-bottom: 0;
+        font-family: 'gravitas one';
+    }   
+
+    body{
+        margin: 0;
+    }
+
+    h2{
+        font-family: 'gravitas one';
+        color: #EDDDD4;
+        font-size: x-large;
+    }
+
+    .nav_button{
+        border: #772E25 solid 2px;
+        border-radius: 50px;
+        align-content: center;
+        background-color: #EDDDD4;
+    }
+
+    .nav_button:hover{
+        color: #772E25;
+        filter: drop-shadow(8px 8px 10px black);
+        transition: all 1s ease;
+        
+    }
+
+    nav{
+        display: flex;
+        font-size: 2rem;    
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    nav li{
+        list-style-type: none;
+        font-family: 'gravitas one';
+    }
+
+    nav a{
+        text-decoration: none;
+        padding:25px;
+        color:black;
+    }
+
+    nav ul{
+        display:flex;
+        justify-content: center;
+        padding: 25px;
+        margin: 1rem;
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+
+        /* drop down */
+    .dropbtn {
+        background-color: #EDDDD4;
+        color: black;
+        font-size: 2rem;
+        border: none;
+        border-radius: 50px;
+        padding: 1rem;
+        font-family: 'gravitas one';
+    }
+
+    .dropdown{
+        position: relative;
+        display: inline-block;
+        border: #772E25 solid 2px;
+        border-radius: 50px;
+    }
+
+  .dropdown :hover{
+        filter: drop-shadow(8px 8px 10px black);
+        transition: .5s ease;
+    }
+
+    .dropdown-content{
+        display: none;
+        position: absolute;
+        background-color: #f1f1f1;
+        min-width: 160px;
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+        z-index: 1;
+    }
+
+        /* Links inside the dropdown */
+    .dropdown-content a{
+        color: #C44536;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+    }
+
+
+    .dropdown-content a:hover{
+        background-color: #772E25;
+    }
+
+
+    .dropdown:hover .dropdown-content{
+        display: block;
+    }
+
+
+    /* home page content */
+
+    #home_page_main{
+        background-image: url("../../images/green_bg.jpg");
+    }
+    #home_page_first_half{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+        row-gap: 2rem;
+        padding: 5rem;
+        background-size: cover;
+    }
+
+    :is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body), #about_me_body{
+        background-color: #C44536;
+    }
+    
+
+    #bio{
+        background-color: #772E2580;
+        grid-row:1/2;
+        grid-column: 1/2;
+        flex-direction: column;
+        justify-content: space-between;
+        align-content: center;
+        border-radius: 20px 0 0 20px;
+    }
+
+    #bio_name{
+        font-family: 'gravitas one';
+        font-size: 3rem;
+        text-align: right;
+        color: #EDDDD4;
+        text-align: center;
+    }
+
+    #bio h3 {
+        text-align: right;
+        padding-right: 1rem;
+        font-size: 14pt;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #EDDDD4;
+    }
+
+    #bio_content{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 3rem;
+        color: #EDDDD4;
+        text-align: center;
+    }
+
+    #bio_image{
+        grid-column: 2/3;
+        grid-row: 1/2;
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+        border-radius: 0 20px 20px 0;
+    }
+
+
+    #experience{
+        grid-column: 2/3;
+        grid-row: 2/3;
+        background-color: #19727880;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-content: center;
+        border-radius: 0 20px 20px 0;
+    }
+
+    #experience_grid{
+        grid-template-columns: auto;
+        grid-template-rows: 1fr, 2fr, .5fr;
+    }
+
+    #experience_title{
+        grid-row: 1/2;
+        font-family: 'gravitas one';
+        font-size: 3rem;
+        color: #EDDDD4;
+        margin: 5px;
+        padding-left: 10px;
+        padding-top: 2px;
+    }
+
+    #experience h3 {
+        grid-row: 3/4;
+        text-align: left;
+        padding-left: 1rem;
+        font-size: 14pt;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #EDDDD4;
+    }
+
+    #experience_list{
+        font-family: Arial, Helvetica, sans-serif;
+        color: #EDDDD4;
+        padding: 10px;
+        font-size: 1rem;
+        grid-row: 2/3;
+    }
+
+    .experience_list_item{
+        font-family: Arial, Helvetica, sans-serif;
+        margin-bottom: 10px;
+        font-weight: bold;
+        font-size: 2rem;
+        padding-left: 3rem;
+        text-align: left;
+        list-style-type: disc;
+        list-style-position: inside;
+    }
+    #experience_img_content{
+        width: max-content;
+        justify-content: center;
+        padding-left: 1fr;
+
+    }
+
+
+    #experience_image{
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+        grid-column: 1/2;
+        grid-row: 2/3;
+        border-radius: 20px;
+    }
+
+
+    
+
+        /* sections */
+  
+    #home_page_second_half{
+
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr;
+        row-gap: 2rem;
+        padding: 5rem;
+        background-size: cover;
+    }
+
+    #home_page_third_half{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: .5fr;
+        row-gap: 2rem;
+        align-content: center;
+        text-align: center;
+        padding: 8%;
+        /* background-image: none; */
+        background-size:cover;
+        color:#197278;
+    }
+
+    #home_page_about_me{
+        grid-row: 1/2;
+        grid-column: 1/4;
+        background-color: #C44536;
+        border-radius: 20px;
+    }
+
+    #home_page_about_me_title{
+        font-family: 'gravitas one';
+        font-size: 3rem;
+        text-align: center;
+        color: #EDDDD4;
+        margin: 5px;
+        padding-top: 2px; 
+    }
+
+    #home_page_about_me_summary{
+        font-family: Arial, Helvetica, sans-serif;
+        color: #EDDDD4;
+        font-size: 2rem;
+    }
+
+    .about_me_items{
+        margin-bottom: 10px;
+        font-weight: bold;
+        font-size: 2rem;
+        list-style-type: disc;
+        list-style-position: inside;
+    }
+
+    #home_page_about_me:hover{
+        filter: drop-shadow(8px 8px 10px black);
+        transition:all 1s ease;
+    }
+    
+    #home_page_about_me a{
+        text-decoration: none;
+    }
+    
+    #home_page_fourth_half{
+       display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: auto 1fr auto;
+        row-gap: 2rem;
+        column-gap:2rem;
+        align-content: center;
+        text-align: center;
+        padding: 8%;
+        padding-top: 2%; 
+        /* background-image: none; */
+        background-size: cover;
+    }
+
+    #home_page_projects_title{
+        grid-row: 2/3;
+        grid-column: 2/3; 
+        border-radius: 20px;
+        background-color:#19727880;
+        padding: 1rem;
+    }
+
+    #home_page_photography{
+        grid-row: 3/4;
+        grid-column: 1/2;
+        background-color:#19727880;
+        border-radius: 20px;
+        padding: 1rem;
+    }
+
+    #home_page_photography:hover{
+        filter: drop-shadow(8px 8px 10px black);
+        transition:all 1s ease;
+    }
+
+    #home_page_video{
+        grid-column: 2/3;
+        grid-row: 3/4;
+        background-color:#19727880;
+        border-radius: 20px;
+        padding: 1rem;
+    }
+
+    #home_page_video h3{
+        font-size: 14pt;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #EDDDD4;
+    }
+
+
+    #home_page_video:hover{
+        filter: drop-shadow(8px 8px 10px black);
+        transition:all 1s ease;
+    }
+
+    #home_page_design{
+        grid-column: 3/4;
+        grid-row: 3/4;
+        background-color:#19727880;
+        border-radius: 20px;
+        padding: 1rem;
+    }
+
+    #home_page_design:hover{
+        filter: drop-shadow(8px 8px 10px black);
+        transition:all 1s ease;
+    }
+
+     .home_page_sections a:link, .home_page_sections a:active, .home_page_sections a:visited{
+        text-decoration: none;
+    }
+
+        /* section align & size */
+
+    #home_page_photography_content, #home_page_video_content, #home_page_design_content{
+        height: 400px;
+        width: auto;
+    }
+
+
+        /*home page resume */
+    #home_page_resume{
+        grid-row: 4/5;
+        grid-column: 2/3;
+        border-radius: 20px;
+        background-color: #19727880;
+        padding: 1rem;
+        text-align: center;
+        font-family: 'gravitas one';
+        color: #EDDDD4;
+        font-size: x-large;
+    }
+
+    #home_page_resume:hover{
+        filter: drop-shadow(8px 8px 10px black);
+        transition:all 1s ease;
+    }
+
+    #home_page_resume a:active, #home_page_resume a:link, #home_page_resume a:visited, #home_page_resume a:hover,  #home_page_resumea a:active{
+        text-decoration: none;
+        color: #EDDDD4;
+    }
+    
+
+        /*about me PAGE*/
+
+    #about_me_wrapper{
+        display: grid;
+        grid-template-rows: repeat(4, auto);
+        row-gap: 2rem;
+        grid-template-columns: 1fr 1fr;
+        padding: 10%;
+    }
+
+    #meet_mariana{
+        grid-column: 2/3;
+        grid-row: 1/2;
+        background-color: #772E25;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-content: center;
+        border-radius: 0 20px 20px 0;
+        padding-right: 2rem;
+    }
+
+    #about_me_title{
+        font-family: 'gravitas one';
+        font-size: 3rem;
+        color: #EDDDD4;
+        margin: 5px;
+        padding-left: 10px;
+        padding-top: 2px;
+        text-align: center;
+    }
+
+    #about_me_summary{
+        font-family: Arial, Helvetica, sans-serif;
+        color: #EDDDD4;
+        padding: 10px;
+        font-size: 19pt;
+        text-align: center;
+    }
+
+    #meet_mariana h3{
+        text-align: left;
+        padding-left: 1rem;
+        font-size: 10pt;
+        color: #EDDDD4;
+    }
+
+
+    #about_me_img_one{
+        grid-row: 1/2;
+        grid-column: 1/2;
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+        border-radius: 20px 0 0 20px;
+    }
+
+
+        /* about me marketing*/
+
+    #marketing_assistant{
+        grid-column: 1/2;
+        grid-row: 2/3;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-content: center;
+        background-color: #772E25;
+        color: #EDDDD4;
+        border-radius: 20px 0 0 20px;
+        
+    }
+
+    #about_me_ma_title{
+        font-family: 'gravitas one';
+        text-align: center;
+        font-size: 3rem;
+        margin-top: 8px;
+        margin-bottom: 60px;
+        color: #EDDDD4;
+    }
+
+    #about_me_ma_summary{
+
+        font-family: Arial, Helvetica, sans-serif;
+        color: #EDDDD4;
+        padding: 10px;
+        list-style-type: none;
+        font-size: 1rem;
+    }
+
+    .about_me_ma_items{
+        font-family: Arial, Helvetica, sans-serif;
+        margin-bottom: 10px;
+        font-weight: bold;
+        font-size: 2rem;
+        padding-left: 4rem;
+        text-align: left; 
+        list-style-type: disc;
+        list-style-position: inside;
+    }
+
+    #marketing_assistant h3 {
+        text-align: right;
+        padding-right: 1rem;
+        font-size: 10pt;
+    }
+
+    #about_me_img_two{
+        grid-row: 2/3;
+        grid-column: 2/3;
+        object-fit:cover;
+        width: 100%;
+        height: 100%;
+        border-radius: 0 20px 20px 0;
+    }
+
+        /*freelance*/
+
+    #about_me_img_three{
+        grid-row: 3/4;
+        grid-column: 1/2;
+        object-fit: cover;
+        height: 100%;
+        width: 100%;
+        border-radius: 20px 0 0 20px;   
+    }
+
+    #freelance{
+        grid-column: 2/3;
+        grid-row: 3/4;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-content: center;
+        background-color: #772E25;
+        color: #EDDDD4;
+        border-radius: 0 20px 20px 0px;
+    }
+
+    #about_me_freelance_title{
+        font-family: 'gravitas one';
+        text-align: center;
+        font-size: 3rem;
+        margin-top: 8px;
+        margin-bottom: 60px;
+        color: #EDDDD4;
+    }
+
+    #about_me_freelance_summary{
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 3rem;
+        color: #EDDDD4;
+        padding: 10px;
+        list-style-position:inside;
+        font-size: 18pt;
+        grid-column: 2/3;
+    }
+
+    .about_me_freelance_items{
+        font-family: Arial, Helvetica, sans-serif;
+        margin-bottom: 10px;
+        font-weight: bold;
+        font-size: 2rem;
+        padding-left: 3rem;
+        text-align: left; 
+        list-style-type: disc;
+        list-style-position: inside;
+    }
+    .about_me_cd_items{
+        font-family: Arial, Helvetica, sans-serif;
+        margin-bottom: 10px;
+        font-weight: bold;
+        font-size: 2rem;
+        padding-left: 3rem;
+        text-align: left; 
+        list-style-type: disc;
+        list-style-position: inside;
+    }
+
+    #about_me_resume{
+        grid-column: 1/3;
+        grid-row: 4/5;
+        border-radius: 20px;
+        background-color: #772E25;
+        padding: 1rem;
+        text-align: center;
+        font-family: 'gravitas one';
+        color: #EDDDD4;
+        font-size: 2rem;
+        padding: 2rem;
+    }
+
+    #about_me_resume:hover{
+        filter: drop-shadow(8px 8px 10px black);
+        transition:all 1s ease;
+    }
+
+    #about_me_resume:visited, #about_me_resume a{
+        color:#EDDDD4;
+        text-decoration: none;
+    }
+
+    
+        /* projects */
+
+     body #projects_wrapper{
+        background-color: #EDDDD4;
+        padding-bottom: 3rem;
+    }
+
+
+    #photography_main{
+        display: grid;
+        grid-template-rows: repeat(20, auto);
+        grid-template-columns: repeat(2,auto);
+        column-gap: 2rem;
+        margin: 4rem;
+    }
+
+        /* photography */
+
+    #photography_main h1{
+        grid-row: 1/2;
+        grid-column: 1/4;
+        text-align: center;
+        margin: 0;
+        padding-bottom: 1rem;
+        color: #772E25;
+    }
+
+    figcaption{
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .prj_title{
+        font-size: 15pt;
+        font-weight: bold;
+    }
+
+    .prj_des{
+        font-size: 12pt;
+    }
+
+
+    .project_img{
+        object-fit: cover;
+        height: 100%;
+        width: 100%; 
+    }
+
+    #vintage_bash{
+        grid-column: 1/2;
+        grid-row: 2/4;
+    }
+
+    #feast{
+        grid-column: 2/3;
+        grid-row: 2/4;
+    }
+
+    #prof_bmw{
+        grid-column: 1/2;
+        grid-row: 4/6;
+    }
+
+    #hc_horz{
+        grid-column: 2/3;
+        row-gap: 5px;
+    }
+
+    #hc_sprit{
+        grid-row: 4/5;
+    }
+
+    #hc_band{
+        grid-row: 5/6;
+    }
+
+    #loco{
+        grid-column: 1/2;
+        grid-row: 6/7;
+    }
+
+    #car_detail{
+        grid-column: 2/3;
+        grid-row: 6/7;
+    }
+
+    #miata_horz{
+        grid-column: 1/2;
+        row-gap: 5px;
+    }
+
+    #miata_far{
+        grid-row: 7/8;
+    }
+
+    #miata_close{
+        grid-row: 8/9;
+    }
+
+    #album{
+        grid-column: 2/3;
+        grid-row: 7/9;
+    }
+
+    #car_meet{
+        grid-column: 1/2;
+        grid-row: 8/11;
+    }
+
+    #red_e30{
+        grid-column: 2/3;
+        grid-row: 9/11;
+    }
+
+    #wrestling{
+        grid-column: 1/2;
+        grid-row: 11/13;
+    }
+
+    #devin{
+        grid-column: 2/3;
+        grid-row: 11/13;
+    }
+
+    #shorts{
+        grid-column: 1/2;
+        grid-row: 12/14;
+        padding-top: 2rem;
+    }
+
+    #subie{
+        grid-column: 2/3;
+        grid-row: 13/14;
+    }
+
+    #band{
+        grid-column: 1/2;
+        grid-row: 14/15;
+        padding-top: 0;
+    }
+
+    #tan_wrx{
+        grid-column: 2/3;
+        grid-row: 14/15;
+    }
+
+
+
+    /* Video */
+    #video_wrapper{
+        background-color: #EDDDD4;
+        padding-bottom: 3rem;
+    }
+
+    #video_main{
+        display: grid;
+        grid-template-rows: repeat(20, auto);
+        grid-template-columns: repeat(2,auto);
+        column-gap: 2rem;
+        margin: 4rem;
+    }
+
+    #video_main h1{
+        grid-row: 1/2;
+        grid-column: 1/4;
+        text-align: center;
+        margin: 0;
+        padding-bottom: 1rem;
+        color: #772E25;
+    }
+
+    #video_main h2{
+       grid-row: 2/3;
+        grid-column: 1/4;
+        text-align: center;
+        margin: 0;
+        padding-bottom: 1rem;
+        color: #772E25; 
+    }
+
+    .project_vid{
+        object-fit: cover;
+        height: 100%;
+        width: 100%; 
+    }
+
+    .project_vid:hover{
+        /* padding-bottom: 1rem; */
+        filter: drop-shadow(8px 8px 10px black);
+        transition: 2s ease;
+    }
+
+
+    #snowfall{
+        grid-column: 1/2;
+        grid-row: 3/4;
+    }
+
+    #snowfall .prj_des{
+        font-size: 11pt;
+    }
+
+    #lens{
+        grid-column: 2/3;
+        grid-row: 3/4; 
+    }
+
+    #lens .prj_title{
+        font-size: 14pt;
+    }
+
+    #umg_vid1_26{
+        grid-column: 1/2;
+        grid-row: 4/5;
+    }
+
+    #umg_vid1_26 .prj_title{
+        font-size: 12pt;
+    }
+
+    #umg_vid2_26{
+        grid-column: 2/3;
+        grid-row: 4/5;
+    }
+
+     #tag_day_horz{
+        grid-column: 1/2;
+        grid-row: 5/6;
+    }
+
+
+
+    /* Digital design */
+
+    #design_main{
+        display: grid;
+        grid-template-rows: repeat(20, auto);
+        grid-template-columns: repeat(2,auto);
+        column-gap: 2rem;
+        margin: 4rem;
+    }
+
+    #design_main h1{
+        grid-row: 1/2;
+        grid-column: 1/4;
+        text-align: center;
+        margin: 0;
+        padding-bottom: 1rem;
+        color: #772E25;
+    }
+
+    #design_wrapper{
+        background-color: #EDDDD4;
+        padding-bottom: 4rem;
+        
+    }
+
+    #design_main a:hover{
+        filter: drop-shadow(8px 8px 10px black);
+        transition: 2s ease;
+    }
+
+    #design_main figcaption{
+        padding-top: 1rem;
+        font-weight: 100;
+    }
+
+    #merch_front{
+        grid-column: 1/2;
+        grid-row: 2/4;
+    }
+
+    #merch_back{
+        grid-column: 2/3;
+        grid-row: 2/4;
+    }
+    
+    #brand_guide{
+       grid-column: 2/3;
+        grid-row:6/8; 
+    }
+
+
+    #e30_graphic{
+        grid-column: 1/2;
+        grid-row: 4/6;
+    }
+
+    #e30_graphic .prj_title{
+        font-size: 14pt;
+    }
+
+    #new_hire{
+        grid-column: 1/2;
+        grid-row: 6/7;
+        
+    }
+
+
+    #work_ann{
+        grid-column: 1/2;
+        grid-row: 7/8;
+        
+    }
+
+
+    #wrx_graphic{
+        grid-column: 2/3;
+        grid-row: 4/6;
+        
+        
+    }
+
+    #wrx_graphic .prj_title{
+        font-size: 12pt;
+    }
+
+
+    /* Zine */
+    
+    #zine-title{
+        grid-column: 1/3;
+        grid-row: 8/9;
+        color: #197278;
+        text-align: center;
+    }
+
+    #zine_cover{
+        grid-column:1/2;
+        grid-row: 9/11;
+    }
+
+    #zine_pg1{
+        grid-column: 2/3;
+        grid-row: 9/11;
+    }
+
+    #zine_pg2{
+        grid-column: 1/2;
+        grid-row: 11/13;
+    }
+
+    #zine_pg3{
+        grid-column: 2/3;
+        grid-row: 11/13;
+    }
+
+    #zine_pg4{
+        grid-column: 1/2;
+        grid-row: 13/15;
+    }
+
+    #zine_pg5{
+        grid-column: 2/3;
+        grid-row: 13/15;
+    }
+
+    #zine_pg6{
+        grid-column: 1/2;
+        grid-row: 15/17;
+    }
+
+    #zine_back{
+        grid-column: 2/3;
+        grid-row: 15/17;
+    }
+
+    /* contact page */
+
+    #contact_grid{
+        display: grid;
+        grid-template-rows: auto auto;
+        grid-template-columns: 1fr 1fr;
+        background-color: #EDDDD4;
+        padding-top: 4rem;
+        padding-bottom: 3rem;
+        justify-content: center;    
+    }
+
+    #contact_tag_line{
+        font-size: 3rem;
+        font-weight: bolder;
+        color: #772E25;
+        text-align: center;
+        margin-top: 0;
+        padding-top: 0;
+    }
+
+    #contact_text{
+        grid-column: 1/2;
+        grid-row: 1/2;
+        text-align: left;
+    }
+
+
+    #location1, #location2, #phone{
+        color: var(--cream)
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 2rem;
+        padding: 3rem;
+    }
+        
+
+
+    #contact_right_side{
+        grid-column: 2/3;
+        grid-row: 1/2;
+        display: flex;
+        flex-direction: column;
+        row-gap: 2rem;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+    }
+
+    #contact_text li{
+        list-style: none;
+        padding-left: 3rem;
+        font-weight: 700;
+        line-height: 30%;
+    }
+
+
+    .contact_button{
+        border-radius: 50px;
+        font-size: 20pt;
+        background-color: #C44536;
+        width: 200px;
+        font-family: 'gravitas one';
+        text-align: center;
+        list-style: none;
+        padding: 1rem;
+    }
+
+
+    .contact_button a{
+        text-decoration: none;
+        color: #EDDDD4;
+    }
+
+
+
+    .contact_button:visited{
+        color: #EDDDD4;
+        text-decoration: none;
+    }
+
+    .contact_button:hover{
+        filter: drop-shadow(8px 8px 10px black);
+        transition: 2s ease;
+    }
+
+
+
+
+
+    footer{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 17px;
+        text-align: left;
+        display: grid;
+        grid-template-columns:  1fr 1fr 1fr;
+        width: 100%;
+        grid-template-rows: auto auto;
+        background-color: #197278;
+    }
+
+    #footer_left{
+        grid-column: 1/2;
+        justify-content: space-between;
+    }
+
+    #footer_name{
+        grid-row: 1/2;
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    #footer_h3{
+        font-family: 'gravitas one';
+        color: #EDDDD4;
+        grid-row: 2/3;
+        padding-left: 2rem;
+        padding-right: 2rem;
+        text-align: left;
+    }
+
+    footer h4{
+        color: #EDDDD4;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 8pt;
+        grid-row: 2/3;
+        padding: 2rem;
+    }
+
+    #footer_important_links{
+        grid-column: 2/3;
+        grid-row: 1/2;
+        text-align: left;
+    }
+
+    #footer_important_links_content{
+        font-weight: bold;
+        grid-column: 2/3;
+        grid-row: 2/3;
+        text-align: left;
+        list-style-type: none;
+        margin-left: 0;
+    }
+
+    #footer_socials{
+        grid-column: 3/4;
+        grid-row: 1/2;
+    }
+
+    footer address{
+        font-weight: bold;
+        grid-column: 3/4;
+        grid-row: 2/3;
+        text-align: left;
+    }
+
+    footer h2{
+        padding-bottom: 0.5rem; 
+        color: black;  
+    }
+
+    footer a{
+        text-decoration: none;
+        font-style: normal;
+        margin-left: 0;
+        color:#EDDDD4;
+    }
+
+    footer :visited{
+        text-decoration: none;
+        color: #EDDDD4;
+    }
+
+    footer a:hover{
+        color: black;
+    }
+
+    footer ul{
+        padding-left: 0;
+        margin-left: 0;
+        list-style-type: none;
+        line-height: 2em;
+    }
+
+
+
+
+
+
+
+    @media screen and (min-width: 300px) and (max-width: 1050px){
+        nav{
+            padding: 3rem;
+            margin-right: 0;
+        }
+
+        html, body{
+            width: 100%;
+            height: 100%;
+            margin: 0px;
+            padding: 0px;
+            overflow-x: hidden; 
+
+        }
+
+
+        #bio_left, #experience_right{
+            text-align: center;
+            padding-left: 8%;
+            padding-right: 8%;
+        }
+
+        #home_page_first_half, #home_page_second_half, #about_me_wrapper, #projects_wrapper, #contact_grid, #bio h3, #experience h3, #meet_mariana h3, #marketing_assistant h3{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        #bio h3, #experience h3, #meet_mariana h3, #marketing_assistant h3{
+            font-size: 17pt;
+        }
+
+        #bio, #bio_image, #experience, #experience_image, #meet_mariana, #about_me_img_one, #marketing_assistant, #about_me_img_two, #about_me_img_three, #freelance   {
+            border-radius: 20px;
+        }
+
+        #bio, #experience, #home_page_about_me, #meet_mariana{
+            padding: 30px;
+        }
+
+        .home_page_sections{
+            width:70%;
+            height: fit-content;
+        }
+
+        #home_page_about_me_summary{
+            font-size: 2rem;
+        }
+        /* about me */
+        #about_me_summary{
+            font-size: 2rem;
+        }
+
+        #meet_mariana, #marketing_assistant, #freelance{
+            width: 70%;
+        }
+
+        #about_me_ma_summary, #about_me_freelance_summary{
+            text-align: center;
+        }
+
+
+
+
+        /*projects*/
+
+        .prj_title{
+            font-size: 23pt;
+            font-weight: bold;
+        }
+
+        .prj_des{
+            font-size: 19pt;
+        }
+
+        #umg_vid1_26 .prj_title,  #snowfall .prj_des, #lens .prj_title{
+            font-size: 19pt;
+        }
+
+         #photography_main, #video_main, #design_main {
+            display: flex;
+            flex-direction: column;
+        }
+
+        #footer_socials, #footer_h3, #footer_important_links, #footer_name, #footer_important_links_content, footer address{
+            text-align: center;
+            justify-items: center;
+            align-items: center;
+            font-size: 3rem;
+        } 
+
+        /* photography */
+        .prj_title{
+            text-align: left;
+        }
+
+        .prj_des{
+            text-align: right;
+        }
+
+
+        #contact_grid, #contact_text{
+            text-align: center;
+            padding: 0;
+        }
+
+
+        /* footer */
+        footer{
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            text-align: center;
+            align-content: center;
+            width:auto;
+            height: auto;
+            padding-left: 1rem;
+            width: 100%;
+            font-size: 14pt;
+        }
+
+        footer h4{
+            font-size: 16pt;
+        }
+
+
+
+    }
+    @media (min-width:1100px){
+        #home_page_main{
+        grid-template-rows:max-content;
+        height:100%;
+        width: auto;
+        }
+    }
+
+/* ===== HOME PAGE REFRESH: editorial portfolio. Delete from here down to undo. ===== */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body){--wine:#772E25;--red:#C44536;--cream:#EDDDD4;--teal:#197278;--ink:#241412;
+    background:var(--cream);color:var(--ink);font-family:'Instrument Sans',Arial,sans-serif;overflow-x:hidden}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) *{box-sizing:border-box}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) :is(h1,h2){font-family:'Gravitas One',serif;font-weight:400}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) h3{font:400 .85rem 'Instrument Sans',Arial,sans-serif;margin:.75rem 0 0;padding:0;text-align:left;color:inherit;display:block}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) a:focus-visible,:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+/* header */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) header{background:var(--wine);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:.75rem 5vw}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) header h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #name_logo{width:170px;padding:0;filter:none}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) nav{padding:0;margin:0;font-size:1rem}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) nav ul{gap:2rem;margin:0;padding:.5rem 0;align-items:center}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) nav li{border:0;border-radius:0;background:none;filter:none;font-family:inherit}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) nav a,:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .dropbtn{font:600 1rem 'Instrument Sans',Arial,sans-serif;color:var(--cream);background:none;padding:.5rem 0;border:0;filter:none;cursor:pointer}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) nav a:hover,:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .dropbtn:hover{text-decoration:underline;text-underline-offset:6px;filter:none}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .dropdown-content{background:var(--cream);right:0;padding:.5rem 0}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .dropdown:focus-within .dropdown-content{display:block}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .dropdown-content a{color:var(--wine);padding:.6rem 1rem}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .dropdown-content a:hover{background:var(--wine);color:var(--cream)}
+
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) main{background:none;display:block;height:auto}
+
+/* hero */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_first_half{display:grid;grid-template-columns:1.2fr 1fr;gap:0;padding:0;background:var(--red)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #bio{background:none;border-radius:0;padding:5vw;display:flex;flex-direction:column;justify-content:center;color:var(--cream)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #bio_name{font-size:clamp(2.8rem,7vw,6.5rem);line-height:1.02;text-align:left;margin:0}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #bio_content{font:600 1.6rem 'Instrument Sans',Arial,sans-serif;text-align:left;margin:1.5rem 0 0}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .bio_line{font-size:1.15rem;line-height:1.6;max-width:32ch}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #bio_image{width:100%;height:100%;max-height:85vh;object-fit:cover;border-radius:0}
+
+/* work */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_fourth_half{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto;gap:2.5rem 1.5rem;padding:6rem 5vw;text-align:left}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_projects_title{grid-area:1/1/2/-1;background:none;border-radius:0;padding:0 0 1rem;margin:0;color:var(--wine);font-size:clamp(2.5rem,6vw,5rem);border-bottom:2px solid var(--wine)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .home_page_sections{grid-area:auto;background:none;border-radius:0;padding:0;width:auto;color:var(--ink)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .home_page_sections a{display:flex;flex-direction:column-reverse;color:var(--wine)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .home_page_section_title{color:var(--wine);font-size:1.5rem;margin:1rem 0 0}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .home_page_sections img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:opacity .2s}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .home_page_sections a:hover img{opacity: 0.99;
+filter:drop-shadow(8px 8px 10px #197278);}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_resume{grid-column:2/3;start;background:var(--wine);border-radius:50px;padding:1rem 2.5rem;font:600 1rem;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+
+/* about */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_third_half{display:block;padding:6rem 5vw;background-image: url(../images/green_bg.jpg);text-align:left}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_about_me{padding:0;border-radius:0; background: none;}
+#home_page_about_me:hover{filter: drop-shadow(8px 8px 10px #197278);}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_about_me_title{text-align:left;font-size:clamp(2.5rem,6vw,5rem);margin:0 0 2rem;color:var(--cream)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_about_me_summary{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;padding:0;margin:0;list-style:none;color:var(--cream)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .about_me_items{list-style:none;font-size:1.3rem;font-weight:600;border-top:1px solid var(--cream);padding-top:1rem}
+
+/* experience */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_second_half{display:grid;grid-template-columns:1fr 1fr;gap:4vw;padding:6rem 5vw;align-items:center}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #experience{grid-area:1/2;background:none;border-radius:0;padding:0;color:var(--ink)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #experience_image{grid-area:1/1;aspect-ratio:4/5;height:auto}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #experience_title{color:var(--cream);padding:0;margin:0;font-size:clamp(2rem,4vw,3.5rem)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #experience_list{padding:1.5rem 0;margin:0}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #experience_img_content{width:auto;max-width:100%;padding:0}
+#experience h3{
+    color:var(--cream);
+}
+
+/* footer */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) footer{background:var(--ink);color:var(--cream);width:auto;padding:4rem 5vw;gap:0 2rem}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) footer :is(h2,h4,#footer_h3,ul,address){color:var(--cream);font-size:1rem;padding-left:0;padding-right:0;text-align:left}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) footer h2{font-size:1.25rem}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) footer h4{font:400 .85rem/1.6 'Instrument Sans',Arial,sans-serif}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) footer a:hover{color:var(--cream);text-decoration:underline}
+
+@media (max-width:800px){
+    :is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) :is(#home_page_first_half,#home_page_second_half,#home_page_fourth_half,#home_page_about_me_summary){display:grid;grid-template-columns:1fr}
+    :is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #bio{padding:3rem 6vw}
+    :is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #experience,:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #experience_image{grid-area:auto;}
+    :is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) header{justify-content:center}
+    :is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) nav ul{justify-content:center;gap:1.25rem}
+    :is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) footer{display:flex;flex-direction:column}
+}
+
+/* ===== BRAND GUIDE LAYER ===== */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body){--forest:#283d3b;--ink:#283d3b;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) :is(h1,h2){font-family:'ohno-fatface','Abril Fatface',serif}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) :is(h3,h4,p,li,nav a,.dropbtn,#bio_content,#home_page_resume){font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+
+/* cream header, as the logotype appears on the brand sheet */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) header{background:var(--cream)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) nav a,:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .dropbtn{color:var(--wine)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .dropdown-content{box-shadow:none;border:2px solid var(--wine)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .dropdown-content a:hover{color:var(--cream)}
+
+/* red hero with the brand-sheet wave along the top */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_first_half{position:relative}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_first_half::before{content:"";position:absolute;inset:-1px 0 auto;height:56px;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1440V30C1320 0 1220 95 1100 85S900 10 760 25 610 100 540 80 450 0 380 15 260 100 180 90 60 20 0 45Z' fill='%23edddd4'/%3E%3C/svg%3E") center/100% 100%}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #bio{padding-top:6rem}
+
+/* projects: cream with your sparkle beside the title */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_projects_title{border-bottom:6px solid var(--teal)}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) .home_page_sections img{border:8px solid var(--forest);border-radius:14px}
+
+/* your damask texture */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_third_half,:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) footer{ background-image: url("../../images/green_bg.jpg") center/cover}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_third_half{border-top:14px solid var(--red);border-bottom:14px solid var(--teal)}
+
+/* slanted stripes, like the font panel on your sheet */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) #home_page_second_half{padding-top:10rem;padding-bottom:10rem;
+    background:linear-gradient(174deg,var(--teal) 0 4rem,var(--red) 4rem 5rem,transparent 5rem),var(--cream)}
+
+/* ===== ABOUT ME ===== */
+#about_me_body #about_me_wrapper{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0}
+#about_me_body :is(#meet_mariana,#marketing_assistant,#freelance, #creative_director){border-radius:0;padding:4rem 5vw;width:auto;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:var(--cream)}
+#about_me_body #meet_mariana{background:var(--red)}
+#about_me_body #marketing_assistant{background:#283d3b url("../../images/green_bg.jpg") center/cover}
+#about_me_body #freelance{background:var(--teal)}
+#about_me_body :is(#about_me_title,#about_me_ma_title,#about_me_freelance_title, #about_me_cd_title){color:var(--cream);font-size:clamp(2.2rem,4.5vw,4.5rem);text-align:left;margin:0 0 1.5rem;padding:0}
+#about_me_body :is(#about_me_summary,#about_me_ma_summary,#about_me_freelance_summary, #about_me_cd_summary){font-size:1.3rem;line-height:1.7;text-align:left;padding:0;margin:0;list-style:none;max-width:36ch}
+#about_me_body :is(.about_me_ma_items,.about_me_freelance_items, .about_me_cd_items){font-size:1.4rem;list-style:none;padding:.75rem 0;margin:0;border-top:1px solid var(--cream)}
+#about_me_body :is(#about_me_img_one,#about_me_img_two,#about_me_img_three, #about_me_img_cd){border-radius:0;width:100%;height:100%;min-height:420px;object-fit:cover}
+#about_me_body #about_me_resume{justify-self:center;margin:3rem;border-radius:50px;padding:1rem 2.5rem;background:var(--wine);font:600 1rem 'Helvetica Neue',Arial,sans-serif;}
+
+/* ===== CREATIVE DIRECTOR + RESUME BUTTON ===== */
+#about_me_body #creative_director{position:relative;background:var(--wine);color:var(--cream);display:flex;flex-direction:column;justify-content:center;padding:4rem 5vw}
+#about_me_body #about_me_resume{grid-area:auto;justify-self:auto;align-self:flex-start;margin:2rem 0 .5rem;background:var(--cream);padding:.9rem 2rem}
+
+
+/* ===== PHOTOGRAPHY: photos keep their own shapes ===== */
+#photography_body #photography_main{display:block;columns:3 280px;column-gap:1.5rem;margin:0;padding:4rem 5vw}
+#photography_body #photography_main h1{column-span:all;text-align:left;font-size:clamp(2.5rem,7vw,6rem);margin:0 0 2.5rem;}
+#photography_body :is(#hc_horz,#miata_horz){display:contents}
+#photography_body figure{break-inside:avoid;margin:0 0 2rem}
+#photography_body .project_img{display:block;width:100%;height:auto;border:8px solid var(--forest);border-radius:14px}
+#photography_body figcaption{display:block;padding-top:.6rem}
+#photography_body .prj_title{font-size:1.15rem;color:var(--wine);text-align:left}
+#photography_body .prj_des{font-size:.9rem;text-align:left}
+
+@media (max-width:800px){
+    #about_me_body #about_me_wrapper{display:grid;grid-template-columns:1fr}
+    #about_me_body #about_me_wrapper>*{grid-area:auto}
+}
+
+/* ===== DIGITAL DESIGN: rows read left to right so the zine stays in order ===== */
+#design_body #design_main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));grid-template-rows:none;grid-auto-rows:auto;gap:2.5rem 1.5rem;margin:0;padding:4rem 5vw}
+#design_body #design_main>*{grid-area:auto;margin:0;width:auto;}
+#design_body #design_main :is(h1,#zine-title){grid-column:1/-1;column-span: all;
+    text-align: left;
+    font-size: clamp(2.5rem, 7vw, 6rem);
+    margin: 0 0 2.5rem;}
+#design_body #design_main h1{font-size:clamp(2.5rem,7vw,6rem);color:var(--cream) }
+#design_body #zine-title{font-size:clamp(2rem,4.5vw,3.5rem)}
+#design_body figure{margin:0}
+#design_body .project_img{display:block;width:100%;height:auto;}
+#design_body figcaption{display:block;padding-top:.6rem}
+#design_body .prj_title{font-size:1.15rem;color:var(--wine);text-align:left}
+#design_body .prj_des{font-size:.9rem;text-align:left}
+
+/* ===== TEXTURES + BRAND ICONS ===== */
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body){background:var(--cream) none center/cover fixed}
+:is(#home_page_body,#about_me_body,#photography_body,#design_body,#video_body,#contact_body) header{background:var(--cream) none center/cover;}
+#home_page_body #home_page_first_half{background:#c44536 none center/cover}
+#home_page_body #home_page_fourth_half,#home_page_body main{background:transparent}
+#home_page_body #home_page_second_half{background:linear-gradient(174deg,var(--teal) 0 4rem,var(--red) 4rem 5rem,transparent 5rem),var(--wine) none center/cover}
+#about_me_body #meet_mariana{background:#c44536 none center/cover}
+
+/* starburst title banners */
+#home_page_body #home_page_projects_title,#photography_body #photography_main h1,#design_body #design_main h1{color:var(--cream);background:var(--wine) none center/cover;padding:3rem 2rem;border:8px solid var(--wine);border-radius:14px;text-shadow:3px 3px 0 #000}
+/* cherries, cursor, pen and mouse as stickers */
+#home_page_body #bio,#about_me_body #meet_mariana,#about_me_body #marketing_assistant,#about_me_body #freelance{position:relative}
+
+/* icon strip that closes every page */
+
+@media (max-width:800px){
+    #home_page_body #bio,#about_me_body :is(#meet_mariana,#marketing_assistant,#freelance){padding-bottom:3rem}
+}
+
+/* ===== EXPERIENCE: scattered tools ===== */
+#home_page_body #experience_list{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1.5rem 1.25rem;margin:1.5rem 0;padding:2.5rem 1rem 3.5rem;border-radius:24px}
+#home_page_body .tool{width:clamp(80px,9vw,130px);height:auto;filter:drop-shadow(4px 6px 0 rgba(0,0,0,.3));rotate:-9deg}
+#home_page_body .tool:nth-of-type(2){rotate:7deg;translate:0 28px}
+#home_page_body .tool:nth-of-type(3){rotate:-4deg;translate:0 -8px}
+#home_page_body .tool:nth-of-type(4){rotate:11deg;translate:0 10px}
+#home_page_body .tool:nth-of-type(5){rotate:-12deg;translate:0 30px}
+#home_page_body .tool:nth-of-type(6){width:clamp(140px,16vw,230px);rotate:6deg}
+
+/* ===== VIDEO ===== */
+#video_body #video_wrapper{display:block}
+#video_body #video_main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));grid-template-rows:none;grid-auto-rows:auto;align-items:start;gap:2.5rem 1.5rem;margin:0;padding:4rem 5vw}
+#video_body #video_main>*{grid-area:auto;margin:0;width:auto}
+#video_body #video_main :is(h1,h2){grid-column:1/-1;text-align:left}
+#video_body #video_main h1{font-size:clamp(2.5rem,7vw,6rem);    color: var(--cream);
+    background: var(--wine) none center / cover;
+    padding: 3rem 2rem;
+    border: 8px solid var(--wine);
+    border-radius: 14px;
+    text-shadow: 3px 3px 0 #000;}
+#video_body #video_main h2{color:var(--wine);font-size:1.8rem}
+#video_body figure{margin:0}
+#video_body .project_vid{display:block;width:100%;height:auto;border:8px solid var(--forest);border-radius:14px}
+#video_body .project_vid:hover{border-color:var(--red)}
+#video_body figcaption{display:block;padding-top:.6rem}
+#video_body .prj_title{font-size:1.15rem;color:var(--wine);text-align:left}
+#video_body .prj_des{font-size:.9rem;text-align:left}
+
+/* ===== ABOUT ME: creative director ===== */
+@media (min-width:801px){
+    #about_me_body #meet_mariana{grid-area:1/1}
+    #about_me_body #about_me_img_one{grid-area:1/2}
+    #about_me_body #marketing_assistant{grid-area:2/1}
+    #about_me_body #about_me_img_two{grid-area:2/2}
+    #about_me_body #about_me_img_cd{grid-area:3/1}
+    #about_me_body #creative_director{grid-area:3/2}
+    #about_me_body #freelance{grid-area:4/1}
+    #about_me_body #about_me_img_three{grid-area:4/2}
+    #about_me_body #about_me_resume{grid-area:5/1/6/3}
+}
+
+/* ===== CONTACT ===== */
+#contact_body #contact_grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:2rem;margin:0;padding:5rem 5vw;align-items:stretch}
+#contact_body #contact_text{grid-area:1/1;position:relative;background:var(--red);color:var(--cream);border:8px solid var(--wine);border-radius:24px;padding:3rem 2rem 8rem;margin:0;width:auto}
+#contact_body #contact_tag_line{color:var(--cream);font-size:clamp(2.8rem,6vw,5.5rem);line-height:1.05;text-align:left;margin:0 0 2rem}
+#contact_body #contact_text ul{list-style:none;padding:0;margin:0}
+#contact_body #contact_text li{font-size:1.3rem;text-align:left;padding:.8rem 0;margin:0;border-top:1px solid var(--cream)}
+#contact_body #contact_text a{color:var(--cream)}
+#contact_body #contact_right_side{grid-area:1/2;display:flex;flex-direction:column;justify-content:center;gap:1.25rem;list-style:none;border:8px solid var(--teal);border-radius:24px;padding:3rem 2rem 8rem;margin:0;width:auto}
+#contact_body .contact_button{background:var(--forest);border:0;border-radius:50px;padding:0;margin:0;width:auto;height:auto;}
+#contact_body .contact_button a{display:block;padding:1.3rem 2rem;color:var(--cream);font:700 1.4rem 'Helvetica Neue',Arial,sans-serif;text-align:center;border-radius:50px}
+#contact_body .contact_button:hover{background:var(--wine)}
+@media (max-width:800px){
+    #contact_body #contact_grid{grid-template-columns:1fr}
+    #contact_body #contact_text,#contact_body #contact_right_side{grid-area:auto}
+}
+
+
+@media (min-width:801px){
+    #about_me_body #meet_mariana{grid-area:1/1}
+    #about_me_body #about_me_img_one{grid-area:1/2}
+    #about_me_body #about_me_img_two{grid-area:2/1}
+    #about_me_body #marketing_assistant{grid-area:2/2}
+    #about_me_body #creative_director{grid-area:3/1}
+    #about_me_body #about_me_img_cd{grid-area:3/2}
+    #about_me_body #about_me_img_three{grid-area:4/1}
+    #about_me_body #freelance{grid-area:4/2}
+}
+
+/* ===== CONTACT ===== */
+#contact_body #contact_grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));grid-template-rows:none;gap:2rem;margin:0;padding:4rem 5vw;height:auto}
+#contact_body #contact_grid>*{grid-area:auto;margin:0;width:auto;height:auto}
+#contact_body #contact_text{padding:3rem;border-radius:24px}
+#contact_body #contact_tag_line{font-size:clamp(3rem,7vw,6rem);color:var(--cream);text-align:left;margin:0 0 2rem;padding:0}
+#contact_body #contact_text ul{list-style:none;padding:0;margin:0}
+#contact_body #contact_text li{font-size:1.3rem;text-align:left;padding-top:2rem; padding-bottom:2rem; 0;border-top:1px solid var(--cream)}
+#contact_body #contact_right_side{display:flex;flex-direction:column;justify-content:center;gap:1.25rem;padding:2rem;list-style:none;background-color: var(--forest); border-radius:24px}
+#contact_body .contact_button{list-style:none;background:var(--cream);border-radius:50px;padding:0;margin:0;width:auto;height:auto;}
+#contact_body .contact_button:hover{background:var(--red)}
+#contact_body .contact_button:hover a{color:var(--cream)}
+#contact_body .contact_button a{display:block;padding:1.1rem;text-align:center;font-size:1.3rem;font-weight:700;color:var(--wine)}
+
+
+/* ===== RESUME BUTTONS ===== */
+ 
+#home_page_body #home_page_resume,#about_me_body #about_me_resume,#contact_body #contact_resume{display:flex;justify-content:center;align-items:center;padding:0;border-radius:50px;}
+#home_page_resume:hover {
+    filter: drop-shadow(8px 8px 10px black);
+    transition:all 1s ease;
+}
+#about_me_resume:hover {
+    filter: drop-shadow(8px 8px 10px black);
+    transition:all 1s ease;
+}
+
+#home_page_body #home_page_resume a,#about_me_body #about_me_resume a,#contact_body #contact_resume a{display:flex;justify-content:center;align-items:center;width:100%;margin:0;padding:1rem 2.5rem;text-align:center;line-height:1.2;font:700 1.1rem 'Helvetica Neue',Helvetica,Arial,sans-serif}
+#about_me_resume a{color:var(--wine)}
